@@ -450,11 +450,13 @@ html {
 }
 
 /* Shared type scale. Sizes change only at breakpoints so every role stays predictable.
+   Scale v2 (2026-11-29): about 12–15 % smaller in every heading role, same values in florenciaacuna.com
+   (hero 30→60, type-h1 26→38, type-h2 22→30, type-h3 20→24, type-s1 17→18; running text stays at 16).
    Every Space Grotesk heading uses one weight (500) and tight letter-spacing, like florenciaacuna.com: mixing 700 and 300 read as "too many typefaces" (feedback, 2026-11).
    Steps: hero (the only big title) > type-h1 (home section titles) > type-h2 (detail-page sections, project names) > type-h3. */
 .type-display {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 3rem;
+  font-size: 2.625rem;
   line-height: 1;
   letter-spacing: -0.04em;
   font-weight: 500;
@@ -462,7 +464,7 @@ html {
 
 .hero-title {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 2rem;
+  font-size: 1.875rem;
   line-height: 1.15;
   letter-spacing: -0.04em;
   font-weight: 500;
@@ -470,7 +472,7 @@ html {
 
 .type-h1 {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.75rem;
+  font-size: 1.625rem;
   line-height: 1.1;
   letter-spacing: -0.035em;
   font-weight: 500;
@@ -478,7 +480,7 @@ html {
 
 .type-h2 {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.5rem;
+  font-size: 1.375rem;
   line-height: 1.15;
   letter-spacing: -0.03em;
   font-weight: 500;
@@ -486,14 +488,14 @@ html {
 
 .type-h3 {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.375rem;
+  font-size: 1.25rem;
   line-height: 1.25;
   letter-spacing: -0.025em;
   font-weight: 500;
 }
 
 .type-s1 {
-  font-size: 1.125rem;
+  font-size: 1.0625rem;
   line-height: 1.6;
   letter-spacing: 0;
   font-weight: 300;
@@ -534,58 +536,58 @@ html {
 
 @media (min-width: 40rem) {
   .hero-title {
-    font-size: 3rem;
+    font-size: 2.625rem;
     line-height: 1.1;
   }
 }
 
 @media (min-width: 48rem) {
   .type-display {
-    font-size: 5rem;
+    font-size: 4.25rem;
   }
 
   .type-h1 {
-    font-size: 2.5rem;
+    font-size: 2.125rem;
   }
 
   .type-h2 {
-    font-size: 2rem;
+    font-size: 1.75rem;
   }
 
   .type-h3 {
-    font-size: 1.5rem;
+    font-size: 1.375rem;
   }
 
   .type-s1 {
-    font-size: 1.25rem;
+    font-size: 1.125rem;
   }
 }
 
 @media (min-width: 64rem) {
   .type-display {
-    font-size: 6rem;
+    font-size: 5.25rem;
   }
 
   .hero-title {
-    font-size: 3.75rem;
+    font-size: 3.25rem;
   }
 
   .type-h1 {
-    font-size: 2.75rem;
+    font-size: 2.375rem;
   }
 
   .type-h2 {
-    font-size: 2.25rem;
+    font-size: 1.875rem;
   }
 
   .type-h3 {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
   }
 }
 
 @media (min-width: 80rem) {
   .hero-title {
-    font-size: 4.5rem;
+    font-size: 3.75rem;
   }
 }
 

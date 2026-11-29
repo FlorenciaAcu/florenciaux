@@ -19,13 +19,13 @@ export const homeEs = {
   about: {
     title: "Sobre mí",
     paragraphs: [
-      "Soy Product Designer con más de cinco años de experiencia en plataformas web, aplicaciones y MVPs.",
+      "Soy Product Designer y Técnica en Sistemas de Información por la Universidad Nacional de San Juan, con más de cinco años de experiencia en plataformas web, aplicaciones y MVPs.",
       "Trabajé dentro de equipos de producto y desarrollo, y también como consultora independiente. Me interesa entender cómo funciona cada producto, desde las necesidades de las personas hasta las reglas y los procesos que condicionan su diseño.",
       "Cuando no estoy diseñando, me encuentras nadando, en Pilates o TPA, tomando un mate cocido —acá le decimos \"yerbiado\"— o pidiendo pizza.",
     ],
     processLink: "Cómo diseñé este portfolio",
     photos: [
-      "Florencia recibiéndose como Técnica en Sistemas de Información en la UNSJ",
+      "Florencia recibiéndose como Técnica en Sistemas de Información en la Universidad Nacional de San Juan",
       "Demo de app en evento",
       "Reunión remota con el equipo",
     ],

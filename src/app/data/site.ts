@@ -46,6 +46,19 @@ export const structuredData = (lang: Lang = "es") => ({
         addressCountry: "AR",
       },
       sameAs: [LINKEDIN_URL, MEDIUM_URL, INSTAGRAM_URL],
+      // Formación (2026-11-29): Técnica en Sistemas de Información por la Universidad Nacional de San Juan. Mismo dato en florenciaacuna.com.
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Universidad Nacional de San Juan",
+        alternateName: "UNSJ",
+        address: { "@type": "PostalAddress", addressLocality: "San Juan", addressCountry: "AR" },
+      },
+      hasCredential: {
+        "@type": "EducationalOccupationalCredential",
+        name: lang === "en" ? "Information Systems Technician" : "Técnica en Sistemas de Información",
+        credentialCategory: "degree",
+        recognizedBy: { "@type": "CollegeOrUniversity", name: "Universidad Nacional de San Juan" },
+      },
       knowsAbout: lang === "en" ? siteEn.knowsAbout : [
         "Product Design",
         "UX/UI Design",

@@ -99,7 +99,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 30, rotate: 5 }}
             animate={ready ? { opacity: 1, y: 0, rotate: 2 } : {}}
             transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            className="relative mx-auto w-full max-w-[300px] sm:max-w-[340px] lg:ml-auto lg:mr-0 lg:max-w-[500px]"
+            className="relative mx-auto w-full max-w-[300px] sm:max-w-[340px] lg:ml-auto lg:mr-8 lg:w-[calc(100%-2rem)] lg:max-w-[500px]"
           >
             <div className="pointer-events-none absolute -inset-8 -z-10 rounded-full bg-[#ff006e]/25 blur-3xl" aria-hidden="true" />
             <div className="rounded-[2rem] bg-gradient-to-br from-[#ff006e] via-[#ff006e]/25 to-[#00e5ff] p-[2px]">

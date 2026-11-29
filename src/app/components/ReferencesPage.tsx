@@ -35,7 +35,7 @@ export function Reveal({ children, className = "" }: { children: ReactNode; clas
 
 /** Número con degradado, el mismo de "Cómo trabajo". */
 export function Num({ n, dark = false, className = "" }: { n: number; dark?: boolean; className?: string }) {
-  return <span className={`${dark ? "text-gradient-brand-dark" : "text-gradient-brand"} text-3xl font-light leading-none tabular-nums lg:text-5xl ${className}`}>{num(n)}</span>;
+  return <span className={`${dark ? "text-gradient-brand-dark" : "text-gradient-brand"} text-3xl font-light leading-none tabular-nums lg:text-4xl ${className}`}>{num(n)}</span>;
 }
 
 /** Fondo oscuro de la Home: manchas de color y retícula de puntos. */
@@ -104,7 +104,7 @@ function Hero() {
             <span aria-hidden="true">/</span>
             <span className="text-gray-200">{HERO.eyebrow}</span>
           </nav>
-          <h1 className="type-h1 mb-6 max-w-3xl !text-[2.5rem] !leading-[1.08] text-white md:!text-[4rem] md:!leading-[1.05]">{HERO.title}</h1>
+          <h1 className="type-h1 mb-6 max-w-3xl !text-[2.125rem] !leading-[1.08] text-white md:!text-[3.375rem] md:!leading-[1.05]">{HERO.title}</h1>
           <p className="type-s1 text-gray-300">{HERO.text}</p>
         </div>
         <Notebook />
@@ -139,7 +139,7 @@ function IdeaCard({
     <Reveal className={`relative flex flex-col gap-4 overflow-hidden p-6 lg:p-8 ${className}`}>
       {dark && <div className="bg-dot-grid-dark absolute inset-0" aria-hidden="true" />}
       {accent ? (
-        <span className="relative text-3xl font-light leading-none tabular-nums text-magenta-strong lg:text-5xl">{num(n)}</span>
+        <span className="relative text-3xl font-light leading-none tabular-nums text-magenta-strong lg:text-4xl">{num(n)}</span>
       ) : (
         <Num n={n} className="relative" />
       )}

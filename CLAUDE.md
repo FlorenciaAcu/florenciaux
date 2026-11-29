@@ -135,7 +135,9 @@ Principio general: cada detalle visual tiene que cambiar cómo se entiende el co
   justificaciones, investigaciones ni métricas inventadas; una regla de negocio no es automáticamente una decisión de
   diseño. Si una decisión solo vuelve a describir el diagrama, no va (en CEMICO se quitó la del anunciador).
 - **Aprobados y no se tocan:** el titular del hero ("Transformo ideas en sistemas que escalan."), "Sobre mí" (incluido el
-  párrafo personal) y el "Qué aprendí" de Consultoría.
+  párrafo personal) y el "Qué aprendí" de Consultoría. Único cambio pedido por Florencia (2026-11-29): el primer párrafo de "Sobre mí"
+  suma "y Técnica en Sistemas de Información por la Universidad Nacional de San Juan"; el mismo dato va en "Sobre mí" y en una
+  respuesta del FAQ de florenciaacuna.com, y en los datos estructurados (`alumniOf`, `hasCredential` en `site.ts`).
 
 ### SEO
 - Los datos estructurados (Person + WebSite, con `sameAs` de LinkedIn, Medium e Instagram y los nombres alternativos) viven en un solo lugar, `structuredData()` de `src/app/data/site.ts`; los usan `SEOHead.tsx` (navegador) y `scripts/prerender.mjs` (HTML compilado). `sameAs` es solo para perfiles propios: las notas de prensa no van ahí.

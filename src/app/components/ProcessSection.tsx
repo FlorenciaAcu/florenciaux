@@ -40,7 +40,7 @@ export function ProcessSection() {
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="relative grid grid-cols-[3.25rem_minmax(0,1fr)] gap-x-4 gap-y-3 border-b border-gray-200 py-6 last:border-b-0 lg:flex lg:flex-col lg:gap-5 lg:border-0 lg:py-0"
             >
-              <span className="text-gradient-brand row-span-2 text-3xl font-light leading-none tabular-nums lg:row-auto lg:text-5xl">
+              <span className="text-gradient-brand row-span-2 text-3xl font-light leading-none tabular-nums lg:row-auto lg:text-4xl">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="type-h3 text-gray-900">{step.title}</h3>

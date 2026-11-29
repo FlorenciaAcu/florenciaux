@@ -81,7 +81,7 @@ export function DetailHero({ title, tagline, onBack, backLabel, crumbs, sticker,
               <span key={position} className={`pointer-events-none absolute h-2 w-2 border border-[#00e5ff] bg-white ${position}`} aria-hidden="true" />
             ))}
 
-            <h1 className="type-h1 max-w-3xl !text-[2.5rem] !leading-[1.08] text-white md:!text-[4rem] md:!leading-[1.05]">
+            <h1 className="type-h1 max-w-3xl !text-[2.125rem] !leading-[1.08] text-white md:!text-[3.375rem] md:!leading-[1.05]">
               {title}
             </h1>
 

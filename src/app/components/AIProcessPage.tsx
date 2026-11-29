@@ -48,7 +48,7 @@ function Hero() {
               <span aria-hidden="true">/</span>
               <span className="text-gray-200">{AI_HERO.eyebrow}</span>
             </nav>
-            <h1 className="type-h1 mb-6 max-w-3xl !text-[2.5rem] !leading-[1.08] text-white md:!text-[4rem] md:!leading-[1.05]">{AI_HERO.title}</h1>
+            <h1 className="type-h1 mb-6 max-w-3xl !text-[2.125rem] !leading-[1.08] text-white md:!text-[3.375rem] md:!leading-[1.05]">{AI_HERO.title}</h1>
             <div className="space-y-4">
               {AI_HERO.text.map((p) => (
                 <p key={p} className="type-s1 text-gray-300">

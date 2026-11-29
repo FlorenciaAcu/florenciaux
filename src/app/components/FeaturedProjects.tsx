@@ -87,7 +87,7 @@ export function FeaturedProjects() {
               <span
                 aria-hidden="true"
                 data-n={String(i + 1).padStart(2, "0")}
-                className="shrink-0 w-14 sm:w-24 text-3xl sm:text-5xl lg:text-6xl font-light text-gray-300 group-hover:text-magenta-strong transition-colors duration-300 tabular-nums before:content-[attr(data-n)]"
+                className="shrink-0 w-14 sm:w-24 text-3xl sm:text-4xl lg:text-5xl font-light text-gray-300 group-hover:text-magenta-strong transition-colors duration-300 tabular-nums before:content-[attr(data-n)]"
                 style={{ fontFamily: "'Space Grotesk', sans-serif" }}
               />
 
