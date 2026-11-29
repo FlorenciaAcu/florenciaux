@@ -103,7 +103,7 @@ export function HeroSection() {
           >
             <div className="pointer-events-none absolute -inset-8 -z-10 rounded-full bg-[#ff006e]/25 blur-3xl" aria-hidden="true" />
             <div className="rounded-[2rem] bg-gradient-to-br from-[#ff006e] via-[#ff006e]/25 to-[#00e5ff] p-[2px]">
-              <div className="relative h-[210px] overflow-hidden rounded-[calc(2rem-2px)] bg-[#111] sm:h-[260px] lg:h-[min(54vh,500px)]">
+              <div className="relative h-[208px] overflow-hidden rounded-[calc(2rem-2px)] bg-[#111] sm:h-[260px] lg:h-[448px]">
                 {/* Es la imagen más grande de la portada (LCP): se pide primero y en el tamaño justo para cada pantalla. */}
                 <img
                   src={heroPhoto960}

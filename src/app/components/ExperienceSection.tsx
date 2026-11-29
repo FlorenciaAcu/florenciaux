@@ -21,13 +21,13 @@ export function ExperienceSection() {
   };
 
   return (
-    <section id="experiencia" className="bg-surface-page/90 pb-20 pt-12 lg:pb-36">
+    <section id="experiencia" className="section-screen bg-surface-page/90 py-14">
       <div className="page-container">
         <div className="mb-5">
           <h2 className="type-h1 text-gray-900">{home.experience.title}</h2>
         </div>
 
-        <p className="type-s1 mb-14 text-gray-600 lg:mb-20">
+        <p className="type-s1 mb-10 text-gray-600 lg:mb-12">
           {home.experience.intro}
         </p>
 
@@ -44,7 +44,7 @@ export function ExperienceSection() {
                   event.preventDefault();
                   navigateTo(experience.slug);
                 }}
-                className="group/item group/open relative flex flex-col py-6 pl-14 pr-4 focus-visible:z-10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-magenta-strong sm:py-7 sm:pl-20 sm:pr-8 lg:min-h-[22rem] lg:justify-start lg:px-8 lg:pb-10 lg:pt-28 lg:first:pl-0 lg:last:pr-0"
+                className="group/item group/open relative flex flex-col py-6 pl-14 pr-4 focus-visible:z-10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-magenta-strong sm:py-7 sm:pl-20 sm:pr-8 lg:justify-start lg:px-8 lg:pb-4 lg:pt-14 lg:first:pl-0 lg:last:pr-0"
               >
                 <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 z-0 w-14 sm:w-20 lg:hidden">
                   {index < journey.length - 1 && (
@@ -59,13 +59,13 @@ export function ExperienceSection() {
                 {index < journey.length - 1 && (
                   <span
                     aria-hidden="true"
-                    className="pointer-events-none absolute left-1/2 top-16 hidden h-px w-full -translate-y-1/2 bg-gray-300 lg:block"
+                    className="pointer-events-none absolute left-1/2 top-4 hidden h-px w-full -translate-y-1/2 bg-gray-300 lg:block"
                   />
                 )}
 
                 <span
                   aria-hidden="true"
-                  className="absolute left-1/2 top-16 z-10 hidden h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 border-2 border-gray-400 bg-surface-page transition-all duration-200 group-hover/item:scale-125 group-hover/item:border-magenta-strong group-focus-visible/item:scale-125 group-focus-visible/item:border-magenta-strong lg:block"
+                  className="absolute left-1/2 top-4 z-10 hidden h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 border-2 border-gray-400 bg-surface-page transition-all duration-200 group-hover/item:scale-125 group-hover/item:border-magenta-strong group-focus-visible/item:scale-125 group-focus-visible/item:border-magenta-strong lg:block"
                 />
 
                 <div className="flex items-center justify-between gap-5">

@@ -8,7 +8,7 @@ export function ProcessSection() {
   const { home } = useI18n();
   const steps = home.process.steps;
   return (
-    <section id="proceso" className="relative bg-surface-page/90 py-20 lg:py-36">
+    <section id="proceso" className="section-screen relative bg-surface-page/90 py-14">
       <div className="page-container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

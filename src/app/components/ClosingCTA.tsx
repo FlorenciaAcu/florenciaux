@@ -13,7 +13,7 @@ export function ClosingCTA({ title, text }: { title?: string; text?: string } = 
   const body = text ?? home.closing.text;
 
   return (
-    <section id="contacto" aria-label={ui.closing.ariaLabel} data-header-theme="dark" className="relative overflow-hidden bg-surface-dark py-16 lg:py-24">
+    <section id="contacto" aria-label={ui.closing.ariaLabel} data-header-theme="dark" className="section-screen relative overflow-hidden bg-surface-dark py-14">
       {/* Animated gradient blobs — same cinematic language as DetailHero */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <div className="animate-blob-1 absolute -top-24 left-1/4 h-80 w-80 rounded-full bg-magenta opacity-[0.18] blur-[110px]" />
@@ -53,7 +53,7 @@ export function ClosingCTA({ title, text }: { title?: string; text?: string } = 
               <a
                 href={item.href}
                 {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="group/open relative flex h-full items-center gap-4 rounded-[20px] border border-white/[0.12] bg-white/[0.04] p-[18px] transition-[border-color,background-color,translate] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-0.5 hover:border-magenta/60 hover:bg-white/[0.065] focus-visible:border-magenta/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-magenta motion-reduce:hover:translate-y-0"
+                className="group/open relative flex h-full items-center gap-4 rounded-3xl border border-white/[0.12] bg-white/[0.04] p-4 transition-[border-color,background-color,translate] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-0.5 hover:border-magenta/60 hover:bg-white/[0.065] focus-visible:border-magenta/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-magenta motion-reduce:hover:translate-y-0"
               >
                 {/* Sin marco de Figma desde 2026-11-29: la misma tarjeta que en florenciaacuna.com */}
                 <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white/[0.08] text-white transition-colors duration-300 group-hover/open:bg-magenta group-focus-visible/open:bg-magenta" aria-hidden="true">

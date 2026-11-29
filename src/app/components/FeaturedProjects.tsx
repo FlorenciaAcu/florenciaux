@@ -45,7 +45,7 @@ export function FeaturedProjects() {
   };
 
   return (
-    <section id="proyectos" className="relative py-20 lg:py-36 bg-surface-page/90">
+    <section id="proyectos" className="section-screen relative py-14 bg-surface-page/90">
       <div className="relative page-container">
         {/* Section header */}
         <motion.div
@@ -62,7 +62,7 @@ export function FeaturedProjects() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="type-s1 text-gray-600 mb-14 lg:mb-20"
+          className="type-s1 text-gray-600 mb-10"
         >
           {home.featured.intro}
         </motion.p>
@@ -81,7 +81,7 @@ export function FeaturedProjects() {
                 e.preventDefault();
                 openCase(item.route);
               }}
-              className="group group/open cursor-pointer flex items-center gap-5 sm:gap-8 py-8 sm:py-10 lg:py-14 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-magenta-strong"
+              className="group group/open cursor-pointer flex items-center gap-5 sm:gap-8 py-6 lg:py-5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-magenta-strong"
             >
               {/* Case number: purely decorative, drawn with CSS so it is not read as text */}
               <span

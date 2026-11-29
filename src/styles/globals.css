@@ -2,6 +2,8 @@
 
 :root {
   --font-size: 16px;
+  /* Alto del header fijo (py-4 + logo): lo usa section-screen para que cada sección ocupe la pantalla visible */
+  --header-h: 61px;
 
   /* ===== Portfolio tokens — source of truth (see docs/DESIGN_SYSTEM.md) ===== */
 
@@ -383,6 +385,50 @@
   max-width: 80rem;
   margin-inline: auto;
   padding-inline: 1.5rem;
+}
+
+/* Una sección = una pantalla (2026-11-29, igual que en florenciaacuna.com).
+   Cada sección del home ocupa al menos el alto visible bajo el header fijo, con el contenido centrado,
+   y al llegar desde el menú queda justo debajo del header: no se ve cortada ni asoma la siguiente.
+   Si el contenido es más alto que la pantalla (Proyectos), la sección crece; nunca se recorta. */
+/* El header mide 61px en celulares y 81px desde md (768px) */
+@media (min-width: 768px) {
+  :root {
+    --header-h: 81px;
+  }
+}
+
+@utility section-screen {
+  min-height: calc(100svh - var(--header-h));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  scroll-margin-top: var(--header-h);
+  /* El page-container centra con margin auto: en una columna flex hay que darle el ancho completo */
+  & > * {
+    width: 100%;
+  }
+}
+
+/* Transiciones entre secciones (2026-11-29), iguales en florenciaacuna.com: al entrar, el contenido de cada sección
+   sube 48px, crece de 0.97 a 1 y aparece; al salir por arriba se desvanece y sube un poco.
+   Solo CSS (scroll-driven): donde el navegador no lo soporta, la sección se ve quieta. El hero no lleva. */
+@keyframes section-in {
+  from { opacity: 0; translate: 0 48px; scale: 0.97; }
+  to { opacity: 1; translate: none; scale: none; }
+}
+@keyframes section-out {
+  from { opacity: 1; translate: none; scale: none; }
+  to { opacity: 0.2; translate: 0 -32px; scale: 0.98; }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section-screen > .page-container {
+      animation: section-in cubic-bezier(0.16, 1, 0.3, 1) both, section-out linear forwards;
+      animation-timeline: view(), view();
+      animation-range: entry 0px entry 360px, exit max(0px, calc(100% - 240px)) exit 100%;
+    }
+  }
 }
 
 html.custom-cursor-active,

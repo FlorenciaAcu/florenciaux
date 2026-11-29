@@ -30,7 +30,7 @@ export function AboutSection() {
   const { lang, home, lp } = useI18n();
   const t = home.about;
   return (
-    <section id="sobre-mi" className="py-20 lg:py-36 bg-surface-page/90">
+    <section id="sobre-mi" className="section-screen py-14 bg-surface-page/90">
       <div className="page-container">
 
         <div className="grid md:grid-cols-2 gap-10 lg:gap-16 items-start">

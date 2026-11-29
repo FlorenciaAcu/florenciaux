@@ -15,7 +15,7 @@ export function SisterSiteBanner() {
   const { ui } = useI18n();
   const t = ui.sister;
   return (
-    <section aria-label={t.ariaLabel} className="bg-surface-page/90 py-16 lg:py-24">
+    <section aria-label={t.ariaLabel} className="section-screen bg-surface-page/90 py-14">
       <div className="page-container">
         <motion.a
           href={`${CONSULTING_URL}#servicios`}
