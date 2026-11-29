@@ -68,7 +68,7 @@ export function Header() {
           onClick={() => go("/")}
           className="-my-1.5 flex items-center gap-2.5 rounded-full py-1.5 hover:opacity-80 transition-opacity duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta focus-visible:ring-offset-2"
         >
-          <IsologoFA variant={isDark ? "light" : "dark"} />
+          <IsologoFA onDark={isDark} />
           <span className={`font-medium text-base transition-colors duration-300 ${isDark ? "text-white" : "text-gray-900"}`}>
             Florencia Acuña
           </span>

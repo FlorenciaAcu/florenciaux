@@ -81,7 +81,7 @@ export function FeaturedProjects() {
                 e.preventDefault();
                 openCase(item.route);
               }}
-              className="group group/open cursor-pointer flex items-center gap-5 sm:gap-8 py-8 sm:py-10 lg:py-14 rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-magenta-strong"
+              className="group group/open cursor-pointer flex items-center gap-5 sm:gap-8 py-8 sm:py-10 lg:py-14 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-magenta-strong"
             >
               {/* Case number: purely decorative, drawn with CSS so it is not read as text */}
               <span
