@@ -70,7 +70,6 @@ export function ExperiencePage({ slug }: Props) {
           crumbs={[{ label: ui.case.experienceCrumb, href: lp("/experiencia") }, { label: experience.company }]}
           sticker={detailSticker(experience.slug)}
           location={experience.location}
-          website={experience.website}
         />
 
         {/* Same structure for every experience: "El desafío" and "Cómo trabajé", then the projects, then the case blocks if there are any (decisions, screens, result), and "Qué aprendí" last.

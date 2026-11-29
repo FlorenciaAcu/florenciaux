@@ -87,7 +87,6 @@ export function CaseStudyPage({ slug }: Props) {
           crumbs={[{ label: ui.case.projectsCrumb, href: lp("/proyectos") }, { label: project.name }]}
           sticker={detailSticker(project.slug)}
           location={project.location}
-          website={project.website}
         />
 
         {project.caseStudy ? (

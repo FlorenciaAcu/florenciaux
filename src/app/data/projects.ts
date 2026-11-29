@@ -57,7 +57,6 @@ export const projects: ProjectDetail[] = [
     year: "2025",
     imageCount: 2,
     location: "Neuquén, Argentina",
-    website: { label: "portalsalud.grupocemico.com.ar", url: "https://portalsalud.grupocemico.com.ar/#/auth/login" },
     caseStudy: {
       meta: [
         { label: "Rol", value: "Product Designer" },
@@ -253,7 +252,7 @@ export const projects: ProjectDetail[] = [
           how: "El Club ya existía, pero los clientes no tenían una forma simple de consultar sus puntos: esa información estaba en Microsoft Access, una herramienta interna de la estación. Había que llevar esos datos existentes a una experiencia que el cliente pudiera consultar por sí mismo, desde el celular y con la menor cantidad de pasos.\n\nDesarrollé un script en Python que sincroniza los datos de Microsoft Access con Google Sheets, la fuente que consulta la web. Desplegué la aplicación web y diseñé la cartelería con el código QR para facilitar el acceso desde la estación.",
         },
         {
-          name: "Datos para la operación",
+          name: "Dashboard operativo",
           brief: "Con la consulta de saldo en funcionamiento, empecé a trabajar con los datos que la estación ya registraba sobre cargas, clientes y canjes.",
           how: "Analicé patrones de consumo, frecuencia de carga, evolución mensual y canjes de premios para entender mejor la operación. Estoy diseñando un dashboard operativo, actualmente en desarrollo, para organizar y consultar esta información de forma más simple.",
         },
@@ -263,14 +262,14 @@ export const projects: ProjectDetail[] = [
   {
     slug: "juan-audagno",
     seo: {
-      title: "AUDAGNO: sitio web de un estudio jurídico",
+      title: "Juan Audagno – Abogado: sitio web de un estudio jurídico",
       description:
         "Diseño e implementación de punta a punta del sitio web profesional de un abogado de La Plata, para presentar sus servicios y facilitar el contacto.",
     },
-    name: "AUDAGNO – Abogado",
+    name: "Juan Audagno – Abogado",
     tagline: "Sitio web profesional para un estudio jurídico, diseñado e implementado de punta a punta.",
     context:
-      "AUDAGNO – Abogado es el sitio web de un abogado de La Plata que trabaja, entre otras áreas, derecho laboral, civil y penal.",
+      "Juan Audagno – Abogado es el sitio web de un abogado de La Plata que trabaja, entre otras áreas, derecho laboral, civil y penal.",
     sector: "Legal",
     challenge: "Presentar sus servicios y ofrecer vías claras para realizar una consulta.",
     role: "Product Designer. Diseñé e implementé el sitio.",
@@ -326,8 +325,8 @@ export const projects: ProjectDetail[] = [
         },
       ],
       images: [
-        { src: audagnoInicio, alt: "Inicio del sitio de AUDAGNO – Abogado en desktop: título, texto de presentación, botones para agendar una consulta y contactar por WhatsApp, y una foto del profesional" },
-        { src: audagnoContacto, alt: "Sección de contacto del sitio de AUDAGNO – Abogado en desktop: datos del estudio a la izquierda y formulario de consulta a la derecha" },
+        { src: audagnoInicio, alt: "Inicio del sitio de Juan Audagno – Abogado en desktop: título, texto de presentación, botones para agendar una consulta y contactar por WhatsApp, y una foto del profesional" },
+        { src: audagnoContacto, alt: "Sección de contacto del sitio de Juan Audagno – Abogado en desktop: datos del estudio a la izquierda y formulario de consulta a la derecha" },
       ],
       learned:
         "Este proyecto me ayudó a entender la importancia de construir una presencia digital clara para un profesional independiente. No alcanza solo con tener una web: también es importante comunicar sus áreas de trabajo, facilitar el contacto y pensar cómo las personas pueden encontrarlo en buscadores. Trabajar el contenido y el posicionamiento desde el diseño me permitió entender mejor cómo una experiencia digital también puede ayudar a conectar a un profesional con potenciales clientes.",

@@ -174,7 +174,7 @@ export const experiences: Experience[] = [
         how: "Diseñé la experiencia de consulta y resolví la integración con los datos existentes, desde el flujo hasta la implementación.",
       },
       {
-        name: "AUDAGNO – Abogado",
+        name: "Juan Audagno – Abogado",
         slug: "juan-audagno",
         brief: "Diseñé e implementé el sitio web de un estudio jurídico de La Plata, con contacto por WhatsApp y un formulario de consultas que llega por correo.",
         how: "Organicé la arquitectura del contenido, diseñé la interfaz responsive y después implementé y publiqué el sitio.",
@@ -198,7 +198,6 @@ export const experiences: Experience[] = [
     company: "Cintelink",
     period: "Junio 2022 – Marzo 2025",
     location: "Córdoba, Argentina",
-    website: { label: "cintelink.com", url: "https://cintelink.com/views/login" },
     tagline: "Plataforma para gestionar y controlar operaciones de abastecimiento de combustible.",
     sector: "Combustible",
     bio: [

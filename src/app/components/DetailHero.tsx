@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { ArrowLeft, ArrowUpRight, ChevronRight, MapPin } from "lucide-react";
+import { ArrowLeft, ChevronRight, MapPin } from "lucide-react";
 import { ReactNode } from "react";
 import { Sticker, type StickerName } from "./Stickers";
 import { handleLinkClick } from "../lib/router";
@@ -14,14 +14,13 @@ interface DetailHeroProps {
   crumbs?: { label: string; href?: string }[];
   /** A personal touch that sits beside the title (desktop only). */
   sticker?: StickerName;
-  /** Optional plain-text references under the title. */
+  /** Optional plain-text reference under the title (where the project or company is). No links here: whoever wants more scrolls (decision 2026-11-27). */
   location?: string;
-  website?: { label: string; url: string };
   children?: ReactNode;
 }
 
 /** Detail-page header: back button + project canvas. Optional references stay plain text — no chips. */
-export function DetailHero({ title, tagline, onBack, backLabel, crumbs, sticker, location, website, children }: DetailHeroProps) {
+export function DetailHero({ title, tagline, onBack, backLabel, crumbs, sticker, location, children }: DetailHeroProps) {
   const { ui } = useI18n();
   return (
     <div data-header-theme="dark" className="relative overflow-hidden bg-[#0a0a0a] pt-28 pb-14 md:pt-32 md:pb-[5.5rem]">
@@ -95,26 +94,12 @@ export function DetailHero({ title, tagline, onBack, backLabel, crumbs, sticker,
             )}
           </div>
 
-          {(location || website) && (
+          {location && (
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border border-t-0 border-white/[0.18] bg-black/[0.16] px-5 py-4 text-sm text-gray-300 md:px-12 md:pb-[1.125rem]">
-              {location && (
-                <span className="inline-flex items-center gap-2">
-                  <MapPin className="h-4 w-4 text-[#ff006e]" aria-hidden="true" />
-                  {location}
-                </span>
-              )}
-              {website && (
-                <a
-                  href={website.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 py-1.5 font-medium text-[#00e5ff] underline underline-offset-4"
-                >
-                  {website.label}
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                  <span className="sr-only">{ui.case.opensInNewTab}</span>
-                </a>
-              )}
+              <span className="inline-flex items-center gap-2">
+                <MapPin className="h-4 w-4 text-[#ff006e]" aria-hidden="true" />
+                {location}
+              </span>
             </div>
           )}
 
