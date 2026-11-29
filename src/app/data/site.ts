@@ -5,8 +5,8 @@ import type { Lang } from "../i18n/routes";
 export const SITE_URL = "https://www.florenciaux.com";
 export const SITE_NAME = "Florencia Acuña";
 
-/** The real asset lives in public/images/og-image.png. Open Graph needs an absolute URL. */
-export const OG_IMAGE_PATH = "/images/og-image.png";
+/** The real asset lives in public/images/og-florenciaux.jpg (1200×630, generada el 2026-11-28: logo FA, nombre, rol y foto). Open Graph needs an absolute URL. */
+export const OG_IMAGE_PATH = "/images/og-florenciaux.jpg";
 export const absoluteUrl = (path: string) => `${SITE_URL}${path}`;
 
 /** Per-page metadata a project or experience can define. Everything is optional: missing fields are derived from existing content. */

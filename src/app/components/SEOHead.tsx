@@ -20,7 +20,7 @@ interface SEOProps {
 }
 
 const DEFAULTS = {
-  title: "Florencia Acuña | Diseño UX/UI y Product Design en Argentina",
+  title: "Florencia Acuña | Product Designer · Diseño UX/UI",
   description:
     "Product Designer en Argentina. Diseño UX/UI de sitios web, apps y rediseño de productos digitales, con foco en experiencia de usuario, negocio y equipos.",
   ogDescription:

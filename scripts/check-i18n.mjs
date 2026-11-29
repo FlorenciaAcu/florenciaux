@@ -78,7 +78,7 @@ const SAME_ON_PURPOSE = new Map([
   ["Linkin Park", "nombre propio"],
   ["Sticky notes", "término compartido (se usa en inglés en el original)"],
   ["Stickers", "término compartido"],
-  ["AUDAGNO – Abogado", "nombre comercial del sitio, se conserva"],
+  ["Juan Audagno – Abogado", "nombre comercial del sitio, se conserva"],
   ["Chile", "nombre de país"],
   ["Uruguay", "nombre de país"],
   ["Neuquén, Argentina", "ubicación (nombre propio)"],
@@ -229,7 +229,7 @@ checkEnglishText("", siteEn.homeDescription, "siteEn.homeDescription");
 checkEnglishText("", siteEn.homeOgDescription, "siteEn.homeOgDescription");
 checkEnglishText("", siteEn.personDescription, "siteEn.personDescription");
 siteEn.knowsAbout.forEach((item, i) => SAME_ON_PURPOSE.has(item) || checkEnglishText("", item, `siteEn.knowsAbout[${i}]`));
-if (siteEn.homeTitle === "Florencia Acuña | Diseño UX/UI y Product Design en Argentina") fail("siteEn.homeTitle", "igual al título en español");
+if (siteEn.homeTitle === "Florencia Acuña | Product Designer · Diseño UX/UI") fail("siteEn.homeTitle", "igual al título en español");
 }
 
 // Una página pública en inglés no puede enlazar a una que no lo sea: el Home enlaza a todos los casos, experiencias y páginas editoriales.
