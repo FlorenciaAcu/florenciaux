@@ -6,7 +6,8 @@ import { Sticker } from "./Stickers";
 import { useSplashDone } from "./SplashLoader";
 import { CV_BY_LANG } from "../data/contact";
 import { useI18n } from "../i18n/useI18n";
-import heroPhoto from "../../imports/hero-flor.jpg";
+import heroPhoto480 from "../../imports/hero-flor-480.webp";
+import heroPhoto960 from "../../imports/hero-flor-960.webp";
 
 export function HeroSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -103,10 +104,16 @@ export function HeroSection() {
             <div className="pointer-events-none absolute -inset-8 -z-10 rounded-full bg-[#ff006e]/25 blur-3xl" aria-hidden="true" />
             <div className="rounded-[2rem] bg-gradient-to-br from-[#ff006e] via-[#ff006e]/25 to-[#00e5ff] p-[2px]">
               <div className="relative h-[210px] overflow-hidden rounded-[calc(2rem-2px)] bg-[#111] sm:h-[260px] lg:h-[min(54vh,500px)]">
+                {/* Es la imagen más grande de la portada (LCP): se pide primero y en el tamaño justo para cada pantalla. */}
                 <img
-                  src={heroPhoto}
+                  src={heroPhoto960}
+                  srcSet={`${heroPhoto480} 480w, ${heroPhoto960} 960w`}
+                  sizes="(min-width: 1024px) 500px, 340px"
+                  width={960}
+                  height={960}
                   alt={t.photoAlt}
                   className="h-full w-full object-cover object-[50%_28%]"
+                  fetchPriority="high"
                   decoding="async"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/70 to-transparent" />

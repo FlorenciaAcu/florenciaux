@@ -1,6 +1,10 @@
-import photo1 from '../../imports/27-2022-_MG_2698.jpg';
-import photo2 from '../../imports/graduacion-unj-sistemas-info.jpg';
-import photo4 from '../../imports/IMG_8281.jpeg';
+// WebP en dos tamaños (generados desde las fotos originales, que siguen en src/imports): el navegador elige el que necesita.
+import photo1Sm from '../../imports/about-foto-1-480.webp';
+import photo1Lg from '../../imports/about-foto-1-800.webp';
+import photo2Sm from '../../imports/about-graduacion-640.webp';
+import photo2Lg from '../../imports/about-graduacion-1100.webp';
+import photo4Sm from '../../imports/about-foto-2-480.webp';
+import photo4Lg from '../../imports/about-foto-2-800.webp';
 import { motion } from 'motion/react';
 import { Sticker, StickerName } from './Stickers';
 import { PageLink } from './PageLink';
@@ -9,9 +13,9 @@ import { useI18n } from '../i18n/useI18n';
 import { isPageAvailable } from '../i18n/routes';
 
 const photos = [
-  { src: photo2, position: "object-[50%_55%]", zoom: "md:origin-[50%_62%] md:scale-[1.4] md:hover:scale-[1.46]", span: "hero" },
-  { src: photo1, position: "object-center", zoom: "", span: "small" },
-  { src: photo4, position: "object-center", zoom: "", span: "small" },
+  { src: photo2Lg, srcSet: `${photo2Sm} 640w, ${photo2Lg} 1050w`, sizes: "(min-width: 768px) 40vw, 100vw", position: "object-[50%_55%]", zoom: "md:origin-[50%_62%] md:scale-[1.4] md:hover:scale-[1.46]", span: "hero" },
+  { src: photo1Lg, srcSet: `${photo1Sm} 480w, ${photo1Lg} 800w`, sizes: "(min-width: 768px) 20vw, 50vw", position: "object-center", zoom: "", span: "small" },
+  { src: photo4Lg, srcSet: `${photo4Sm} 480w, ${photo4Lg} 800w`, sizes: "(min-width: 768px) 20vw, 50vw", position: "object-center", zoom: "", span: "small" },
 ] as const;
 
 const interests: { name: "swim" | "pilates" | "mug" | "pizza" | "cat"; rotate: number }[] = [
@@ -88,6 +92,8 @@ export function AboutSection() {
               >
                 <img
                   src={photo.src}
+                  srcSet={photo.srcSet}
+                  sizes={photo.sizes}
                   alt={t.photos[i]}
                   className={`w-full h-full object-cover ${photo.position} ${photo.zoom} transition-transform duration-500 ease-out hover:scale-[1.06]`}
                   loading="lazy"
