@@ -111,7 +111,7 @@ export const AI_DELIVERABLES = {
 };
 
 export const AI_CTA = {
-  title: "¿Tenés un proyecto en mente?",
-  text: "Podemos conversar sobre lo que necesitás resolver y definir cómo puedo ayudarte desde el diseño de producto.",
+  title: "¿Tienes un proyecto en mente?",
+  text: "Podemos conversar sobre lo que necesitas resolver y definir cómo puedo ayudarte desde el diseño de producto.",
   cta: "Hablemos de tu proyecto",
 };

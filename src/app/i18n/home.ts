@@ -21,7 +21,7 @@ export const homeEs = {
     paragraphs: [
       "Soy Product Designer con más de cinco años de experiencia en plataformas web, aplicaciones y MVPs.",
       "Trabajé dentro de equipos de producto y desarrollo, y también como consultora independiente. Me interesa entender cómo funciona cada producto, desde las necesidades de las personas hasta las reglas y los procesos que condicionan su diseño.",
-      "Cuando no estoy diseñando, me encontrás nadando, en Pilates o TPA, tomando un mate cocido —acá le decimos \"yerbiado\"— o pidiendo pizza.",
+      "Cuando no estoy diseñando, me encuentras nadando, en Pilates o TPA, tomando un mate cocido —acá le decimos \"yerbiado\"— o pidiendo pizza.",
     ],
     processLink: "Cómo diseñé este portfolio",
     photos: [

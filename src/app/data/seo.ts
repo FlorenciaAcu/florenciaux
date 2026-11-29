@@ -47,7 +47,7 @@ export const AI_PROCESS_PATH = "/como-trabajo-con-ia";
 export const aiSeo: PageSeo = {
   title: "Cómo integro la IA en mi proceso",
   description:
-    "Conocé cómo abordo proyectos de diseño de producto, desde el relevamiento inicial hasta la entrega, y cómo incorporo herramientas de IA en distintas etapas.",
+    "Conoce cómo abordo proyectos de diseño de producto, desde el relevamiento inicial hasta la entrega, y cómo incorporo herramientas de IA en distintas etapas.",
   path: AI_PROCESS_PATH,
 };
 
