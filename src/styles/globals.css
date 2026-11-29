@@ -602,3 +602,33 @@ body { font-weight: 300; }
 .text-xs, .text-sm, .text-\[11px\], .text-\[13px\] { font-weight: 400; }
 .font-medium { font-weight: 400 !important; }
 .font-semibold, .font-bold { font-weight: 500 !important; }
+
+/* ── Banner a la consultora: escena "abrir la otra web" (2026-11-28) ─────────
+   Ciclo de 10 s: se escribe la dirección, carga la página, el cursor va al botón y hace clic,
+   y entra un mensaje de WhatsApp. Solo transform/opacity/clip-path; se pausa con hover y foco,
+   y con reducir movimiento queda quieta en el estado final. */
+.sb-scene * { animation-duration: 10s; animation-iteration-count: infinite; animation-fill-mode: both; }
+.sb-url { display: inline-block; overflow: hidden; white-space: nowrap; vertical-align: bottom; animation-name: sb-type; animation-timing-function: steps(18, end); }
+.sb-caret { animation-name: sb-caret; animation-timing-function: steps(1); }
+.sb-skeleton { animation-name: sb-skeleton; animation-timing-function: ease; }
+.sb-page { animation-name: sb-page; animation-timing-function: cubic-bezier(.16,1,.3,1); }
+.sb-cursor { animation-name: sb-cursor; animation-timing-function: cubic-bezier(.65,0,.35,1); }
+.sb-press { animation-name: sb-press; animation-timing-function: ease-out; }
+.sb-ripple { animation-name: sb-ripple; animation-timing-function: ease-out; }
+.sb-chat { animation-name: sb-chat; animation-timing-function: cubic-bezier(.16,1,.3,1); }
+.sb-progress { transform-origin: left; animation-name: sb-progress; animation-timing-function: ease-out; }
+@keyframes sb-type { 0%, 4% { max-width: 0; } 26%, 100% { max-width: 18ch; } }
+@keyframes sb-caret { 0%, 26% { opacity: 1; } 27%, 100% { opacity: 0; } }
+@keyframes sb-progress { 0%, 27% { transform: scaleX(0); opacity: 1; } 36% { transform: scaleX(1); opacity: 1; } 40%, 100% { transform: scaleX(1); opacity: 0; } }
+@keyframes sb-skeleton { 0%, 27% { opacity: 1; } 38%, 100% { opacity: 0; } }
+@keyframes sb-page { 0%, 34% { opacity: 0; transform: translateY(10px); } 42%, 94% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+@keyframes sb-cursor { 0%, 44% { transform: translate(120px, 90px); opacity: 0; } 47% { opacity: 1; } 58%, 70% { transform: translate(0, 0); opacity: 1; } 76%, 100% { transform: translate(0, 0); opacity: 0; } }
+@keyframes sb-press { 0%, 59% { transform: none; } 61% { transform: scale(.92); } 64%, 100% { transform: none; } }
+@keyframes sb-ripple { 0%, 60% { transform: scale(.4); opacity: 0; } 62% { opacity: .55; } 72%, 100% { transform: scale(2.2); opacity: 0; } }
+@keyframes sb-chat { 0%, 70% { opacity: 0; transform: translateY(14px) scale(.96); } 75%, 94% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+.group\/open:hover .sb-scene *, .group\/open:focus-visible .sb-scene * { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .sb-scene * { animation: none !important; }
+  .sb-url { max-width: 18ch; }
+  .sb-caret, .sb-skeleton, .sb-progress, .sb-cursor, .sb-ripple { opacity: 0; }
+}

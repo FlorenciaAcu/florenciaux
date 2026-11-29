@@ -16,6 +16,7 @@ import { AI_PROCESS_PATH, experienceSeo, LEGACY_PROCESS_PATH, PROCESS_PATH, proj
 import { FixedBackdrop } from "./components/FixedBackdrop";
 import { ProcessSection } from "./components/ProcessSection";
 import { ClosingCTA } from "./components/ClosingCTA";
+import { SisterSiteBanner } from "./components/SisterSiteBanner";
 import { SplashLoader } from "./components/SplashLoader";
 import { CookieConsent } from "./components/CookieConsent";
 import { NotFoundPage } from "./components/NotFoundPage";
@@ -220,6 +221,7 @@ function AppRoutes() {
           <FeaturedProjects />
           <ProcessSection />
           <ExperienceSection />
+          <SisterSiteBanner />
           <ClosingCTA />
           {/* <ThinkingSection /> */}
           {/* <KnowledgeSection /> */}

@@ -276,7 +276,7 @@ export function AIProcessPage() {
         <Stages />
         <Tools />
         <Deliverables />
-        <ClosingCTA title={AI_CTA.title} text={AI_CTA.text} cta={AI_CTA.cta} />
+        <ClosingCTA title={AI_CTA.title} text={AI_CTA.text} />
       </main>
       <Footer />
     </div>
