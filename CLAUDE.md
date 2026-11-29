@@ -95,6 +95,7 @@ vez en un diagrama y en un párrafo: cada sección puede explicar algo distinto.
 Principio general: cada detalle visual tiene que cambiar cómo se entiende el contenido. Si solo adorna, no va.
 
 ### Nunca debe mostrarse
+- **Botones o enlaces deshabilitados**, ni nada que parezca un botón y no se pueda tocar (política del 2026-11-28, en las dos webs). Todo botón se ve activo; "Próximamente" o "En desarrollo" van como texto, nunca como botón.
 - **Chips, pills ni etiquetas de tags** (Demo, Mobile, SaaS, Rediseño…) en ningún componente.
 - **Adornos sin función:** el subrayado dibujado a mano, líneas laterales decorativas (la que se había puesto en
   "Cómo lo abordé"), la imagen que aparecía al pasar el mouse sobre "Proyectos destacados".
@@ -116,7 +117,7 @@ Principio general: cada detalle visual tiene que cambiar cómo se entiende el co
 ### Estructura y diseño
 - **Consistencia:** si se cambia algo en un detalle, se cambia en todos. Un elemento que aparece en dos lugares se ve y se comporta igual en ambos.
 - **Cards y diagramas:** número, título y descripción van siempre adentro de la card. En desktop los diagramas son siempre horizontales, nunca verticales; solo en pantallas chicas se colapsan en vertical.
-- **Marco de Figma (esquinas con manijas):** solo en la cabecera de los detalles y en el diagrama "Cómo se conecta". Los bloques de Proyectos son filas iguales con línea fina arriba; la flecha arriba a la derecha indica que se abre.
+- **Marco de Figma (esquinas con manijas):** solo en la cabecera de los detalles y en el diagrama "Cómo se conecta". Las tarjetas de contacto del cierre (WhatsApp y correo) lo tuvieron del 2026-11-28 al 2026-11-29; ahora son tarjetas redondeadas de vidrio, iguales en las dos webs. Los bloques de Proyectos son filas iguales con línea fina arriba; la flecha arriba a la derecha indica que se abre.
 - **Lo que se puede abrir se nota:** toda fila o tarjeta que es un link lleva el círculo con flecha arriba a la derecha (`OpenCue`, en `NavArrow.tsx`); al pasar el mouse el círculo se llena de magenta y el título también. Mismo comportamiento en el home y en los detalles.
 - **Sticky notes:** son los pasos del diagrama "Cómo se conecta" (como en FigJam, unidos por flechas). Los datos rápidos (Rol, Industria…) siguen como lista de líneas finas.
 - **Hoja de cuaderno:** el texto de "Sobre mí" va sobre una hoja rayada (`.bg-notebook`). El renglón es 1.65rem, igual al interlineado de `.type-body`: si se toca el interlineado, el espacio entre párrafos o el padding vertical, tienen que seguir siendo múltiplos de 1.65rem.

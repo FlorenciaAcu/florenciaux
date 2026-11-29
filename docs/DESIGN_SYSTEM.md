@@ -4,6 +4,40 @@ Documenta las reglas **aprobadas** del portfolio (fase 1: consolidación técnic
 
 Fuente de verdad de los tokens: `src/styles/globals.css` (importado por `src/styles/index.css`, único CSS del build).
 
+## Marca compartida con florenciaacuna.com
+
+Desde 2026-11-27 florenciaux.com (portfolio) y florenciaacuna.com (consultora, WordPress) comparten **un mismo sistema** y cada una tiene **su propia identidad**.
+Regla: si un cambio es de sistema, se aplica en las dos webs; si es de personalidad, cada web decide. La decisión completa está en el documento
+"Florencia Acuña · Consultora en productos digitales" (Google Drive), sección 06.
+
+| Sistema (igual en las dos) | florenciaux.com, «el escritorio» | florenciaacuna.com, «el estudio» |
+|---|---|---|
+| Isologo: «FA» Space Grotesk 500 sobre tecla oscura `#0a0a0a` redondeada | FA **magenta** `#ff006e` (`IsologoFA.tsx`, `public/favicon.svg`) | FA **cian** (logo e ícono del sitio, `isologo-fa-cian.webp`) |
+| Paleta, Space Grotesk + Manrope, escala de títulos (abajo) | Acento principal magenta | Acento principal cian en superficies (nunca como texto sobre claro); magenta para acciones |
+| Botones píldora, círculo con flecha (`OpenCue`), filas con línea fina, foco magenta, Lucide | Cuaderno, stickers, sticky notes, marcos de Figma, grilla de puntos | Ilustraciones de interfaces, Bento, movimiento funcional; sin stickers |
+| Cierre oscuro «Las buenas ideas necesitan claridad para avanzar.» | Contacto: WhatsApp y correo | Contacto: formulario |
+| **Header idéntico** (`Header.tsx`; en WordPress, bloque "Header compartido" del CSS): vidrio fijo, logo 28 px + nombre Manrope 16/400, secciones 14/400 con subrayado magenta, Contacto en píldora magenta | Inicio, Sobre mí, Proyectos, Experiencia | Servicios, Proyectos, Cómo trabajo, Sobre mí |
+| **Footer idéntico** (`Footer.tsx`; en WordPress, la parte de plantilla del footer + bloque "Footer compartido" del CSS): marca, Navegación, Contacto y pie con "Hecho con ♥ y mucho tecito" | Subtítulo "Product Designer"; enlaces del portfolio; "Preferencias de cookies" | Subtítulo "Consultora en productos digitales"; enlaces de la consultora |
+
+**Puente entre las dos webs:** al final de Navegación del footer, cada una enlaza a la otra (`CONSULTING_URL` en `data/contact.ts`, texto `ui.footer.sisterSite` "Servicios para negocios"; la consultora enlaza de vuelta con "Portfolio de diseño"). Mismo lugar y formato: texto + flecha `ArrowUpRight`, se abre en otra pestaña.
+Además, desde 2026-11-28 la home del portfolio cierra con un banner a la consultora (`SisterSiteBanner.tsx`, textos en `ui.sister`), justo antes del contacto: toda la tarjeta es el enlace con `OpenCue`, no muestra los servicios (se descubren en la consultora, para no adelantar todo) y a la derecha tiene una escena en bucle de 10 s: se escribe "florenciaacuna.com", carga la consultora con su titular real, el cursor hace clic en el botón y llega un mensaje de WhatsApp (clases `.sb-*` en `globals.css`; se pausa con hover y queda quieta con reducir movimiento). Sin marco de Figma.
+**Servicios: son 3 en las dos webs (2026-11-28).** 1) Diseño de producto (UX/UI): diseño o rediseño, siempre a partir de un diagnóstico (la auditoría va siempre). 2) Desarrollo: "Llevo el diseño a una web o un prototipo funcional, con ayuda de IA" (landing pages, webs institucionales, WordPress, prototipos funcionales con IA, SEO on-page básico; nunca prometer productos completos ni programación a mano). 3) Datos y dashboards, "Próximamente". En la consultora cada tarjeta lleva subtítulo y etiquetas de lo que incluye (`.fa-service-tags`); el formulario y el "¿Qué necesitas resolver?" apuntan a estas tres. No dice "solo para negocios": nombra emprendimientos, equipos y negocios.
+**Servicios de la consultora, v2 (2026-11-28):** una tarjeta grande por servicio, con trabajo real (CEMICO, Juan Audagno, Juan Gas), que se apilan al hacer scroll (`position: sticky`, la anterior se achica y oscurece con `animation-timeline: view()`); un acento por tarjeta (negro/magenta, blanco/cian, petróleo/cian) y un enlace "Caso real ↗" bien visible. Clases `.fa-sx-*`; anclas `#diseno`, `#desarrollo`, `#datos`.
+**"¿Qué necesitas resolver?" — ELIMINADA el 2026-11-28.** Se probaron cuatro versiones (dos pasos, un paso desplegable, recuadro aparte, reemplazo de opciones) y Florencia decidió quitar la sección: confundía más de lo que orientaba. No volver a proponerla sin pedido explícito. Historial de la última versión:
+**(histórico) "¿Qué necesitas resolver?" como mini diagnóstico (2026-11-28):** las cuatro opciones en lista (`<details>` exclusivos con `name`, sin contenido) y, debajo, un recuadro aparte que cambia según la opción elegida (`.fa-qz:has(.qa[open]) .pa`): ícono, "Te recomiendo empezar por", el servicio, una frase y "Hablemos" (a `#contacto`). Sin JS ni cambio de URL; sin elegir, un aviso punteado "Elige una opción…".
+**Splash de entrada en la home de la consultora (2026-11-28, idea de daniladigital.com.ar):** pantalla negra con el isologo cian y "Florencia Acuña", una línea magenta→cian que se completa y la pantalla se va hacia arriba a los 1,45 s. Solo CSS (`.fa-splash`), sin bloquear clics; no aparece con reducir movimiento. Se probó con dos pasos y Florencia lo encontró confuso: tiene que orientar, no hacer pensar. Clases `.fa-qz-*`.
+**(reemplazado) Filas de proyectos de la consultora (2026-11-28):** toda la fila llevaba al caso de estudio en florenciaux.com. Desde el 2026-11-29 la card abre una ficha (abajo).
+**"Casos" en la consultora (2026-11-29):** lo que era "Proyectos" se llama "Casos" (menú, footer, "Casos seleccionados", "Ver todos los casos", h1 y URL: la página ahora es `/casos/` y el ancla de la home `#casos`; bajada "Te invito a recorrer los trabajos que hice: qué necesitaba cada cliente y cómo lo resolvimos juntos."). No "casos de éxito": promete resultados medidos que no publicamos.
+**Cards de casos y fichas (2026-11-29):** las cards de la home (4 destacados) y de /proyectos/ (los 5) son tarjetas blancas con borde, captura enmarcada y círculo con flecha; al pasar el mouse suben 6 px y el borde toma el magenta. Sin enlaces de texto ni divisor final: toda la card abre la ficha del caso (`#ficha-<slug>`, `.fa-sheet`, solo CSS con `:target`). Ficha: panel lateral derecho en escritorio y bottom sheet en celular, siempre del alto de la pantalla y sin scroll interno (las capturas se achican para que entre todo). Contenido fijo y sin repetir datos: nombre + botón de cerrar (solo ícono), etiquetas, 1 o 2 capturas, "Sobre el proyecto" (sustantivos: "Arquitectura…", "Documentación…", no "Hice…"), "Sobre el cliente", y los botones "Ver caso de estudio" (a florenciaux.com) y "Ver sitio"/"Ver portal". Etiquetas de color (`.fa-tag-<slug>`, solo en la consultora): servicio (Diseño de producto magenta, Desarrollo cian, Datos y dashboards violeta, con punto) e industria (Salud, Agtech, Combustible, Legal).
+**Contacto (2026-11-29):** las dos webs comparten las piezas: título "Las buenas ideas necesitan claridad para avanzar.", bajada, tarjetas de WhatsApp y correo (redondeadas, de vidrio, ícono en círculo y flecha; sin marco de Figma) y "Respondo en 24–48 hs.". En el portfolio va todo centrado; en la consultora, título, bajada y tarjetas a la izquierda y el formulario a la derecha, sobre vidrio oscuro (sin fondo blanco), con las dos columnas centradas en altura. La agenda vive en el footer ("Agendar una videollamada" abre el modal `#agenda`).
+**Footer (2026-11-29):** en las dos webs, LinkedIn e Instagram como íconos redondos debajo del subtítulo; en Contacto, correo y teléfono (WhatsApp). La consultora suma "Agendar una videollamada"; el portfolio, Medium y CV.
+**Banner al portfolio en "Sobre mí" de la consultora (2026-11-29):** espejo del banner del portfolio hacia la consultora: tarjeta oscura con brillo magenta (sin el cuadradito FA, quitado el 2026-11-29), "¿Quieres conocer mi trabajo en profundidad?" y "Ver portfolio" (`.fa-uxb`). En el portfolio, el banner dice "¿Tienes un proyecto y no sabes por dónde empezar?" y "Ver servicios" (lleva a `florenciaacuna.com/#servicios`).
+**"Así es trabajar conmigo" clickeable (2026-11-29):** cada etapa es un `<details name="fa-jx">`; sin elegir, el recorrido avanza solo cada 6 s; al tocar una etapa, el recorrido arranca desde esa etapa y sigue solo a la siguiente (4 sets de escenas `.fa-jx-setN`, uno por punto de partida; el set aparece con `display:block` y eso reinicia sus animaciones; los pasos usan los alias `fa-jx-actN`/`fa-jx-progN` para reiniciarse a la vez). Sin elegir, se ve el set 1 y se pausa con el mouse encima. La primera etapa ya no asume una videollamada: "por mensaje, correo o en una llamada".
+**Isologo idéntico en las dos webs (2026-11-28):** el logo de florenciaacuna.com (`isologo-fa-cian-v2.webp`, medio 384, también ícono del sitio) se generó desde la misma geometría de `IsologoFA.tsx` (caja 28, FA en Space Grotesk 500 de 13, línea base 19,2), solo cambia el color a cian `#00E5FF`. La versión anterior era otra tipografía y con zoom, y el FA se veía más grande.
+
+Versiones planas del logo (FA negro sobre cuadrado cian o magenta) para avatares, redes e imágenes para compartir; blanco sobre negro para un solo color.
+En WordPress la escala de títulos vive en los estilos globales y en un bloque marcado del CSS adicional ("Escala de títulos compartida con florenciaux.com").
+
 ## Principles
 
 > **Los componentes que cumplen la misma función deben compartir una regla visual. Las diferencias funcionales o editoriales pueden mantener tratamientos distintos de forma deliberada.**
@@ -30,9 +64,9 @@ Cada función semántica tiene **un nombre principal**. Los tamaños cambian sol
 
 | Rol | Clase | Función | Mobile → md → lg |
 |---|---|---|---|
-| Display | `type-display` | Título protagonista de una página | 3rem → 5rem → 6rem |
-| Heading 1 | `type-h1` | Título principal de sección (Sobre mí, Proyectos destacados, Cómo trabajo, Experiencia, título del CTA) | 2.5 → 3.5 → 4.25rem |
-| Heading 2 | `type-h2` | Bloques importantes dentro de una sección o caso (ítems destacados, secciones de los detalles) | 2 → 2.5 → 2.75rem |
+| Display | `type-display` | Título protagonista de una página (sin uso hoy) | 3rem → 5rem → 6rem |
+| Heading 1 | `type-h1` | Título principal de sección (Sobre mí, Proyectos destacados, Cómo trabajo, Experiencia, título del CTA) | 1.75 → 2.5 → 2.75rem |
+| Heading 2 | `type-h2` | Bloques importantes dentro de una sección o caso (nombres de proyecto, secciones de los detalles) | 1.5 → 2 → 2.25rem |
 | Heading 3 | `type-h3` | Subbloques, preguntas, títulos internos | 1.375 → 1.5 → 1.75rem |
 | Compact item title | `type-title-compact` | Título de ítem dentro de una lista densa (empresas en Experiencia). Space Grotesk 1rem / 500 | 1rem |
 | Lead | `type-s1` | Introducción destacada de una sección | 1.125 → 1.25rem |
@@ -40,7 +74,8 @@ Cada función semántica tiene **un nombre principal**. Los tamaños cambian sol
 | Caption / Meta | `type-caption` | Información secundaria: fechas, estados, captions, metadata | 0.875rem |
 | Eyebrow | `type-eyebrow` | Ver regla abajo | 0.75rem, 500, mayúsculas |
 
-- **Específico, no es regla global:** `hero-title` (1.875 → 3 en sm → 3.75 → 4.5rem en xl) pertenece al Hero, que está congelado hasta su propia fase.
+- **Un solo peso en los títulos (2026-11-27):** todo título en Space Grotesk va en **500** con letras juntas (`hero-title` −0.04em, `type-h1` −0.035em, `type-h2` −0.03em, `type-h3` −0.025em, `type-title-compact` −0.02em). Mezclar 700, 400 y 300 se leía como "muchas tipografías" (feedback). El hero es el único título grande.
+- **Específico del Hero:** `hero-title` (2 → 3 en sm → 3.75 → 4.5rem en xl). Los títulos de los detalles (`DetailHero`, páginas de IA y del portfolio) usan `type-h1` con tamaño propio de 2.5 → 4rem.
 - **Deprecated:** `type-s2` es un alias de `type-body`. Se conserva solo porque lo usan los bloques de los casos (`CaseStudyBlocks.tsx`). El código nuevo usa `type-body`.
 - **Eliminados** (sin consumidores): `display-hero`, `display-section`, `display-block` y `lead`.
 
@@ -154,6 +189,40 @@ Patrones que existen (librería `motion`):
 - **Tap feedback:** `whileTap={{ scale: 0.96 }}` en todos los botones (`Button.tsx`).
 - **Crossfade de contenido:** `AnimatePresence mode="wait"` al cambiar de estado sin desmontar el layout (`DesignCodeToggle`).
 - **Blobs** de fondo con keyframes CSS largos (16–24 s).
+
+**Compartido con florenciaacuna.com (2026-11-27):** misma curva expo-out y mismas duraciones (150 ms al tocar, 250 ms en hover y estados, ~500 ms al aparecer una sección, sube 20 px). En WordPress vive en el bloque "Movimiento compartido" del CSS adicional (variables `--fa-ease`, `--fa-dur-instant`, `--fa-dur-fast`; las secciones aparecen con `animation-timeline: view()`). El header de la consultora también se vuelve oscuro sobre el hero con una animación ligada al scroll. No se suman GSAP, Rive ni kits pagos de landing. Personalidad: stickers con rebote acá; ilustraciones animadas allá.
+
+#### Sistema de movimiento compartido (2026-11-28)
+
+Tres tipos de movimiento, en las dos webs:
+
+| Tipo | Para qué | Cómo |
+|---|---|---|
+| Respuesta | Confirmar lo que la persona hace (hover, foco, tap) | 150–250 ms, expo-out, solo color, `transform` u `opacity` |
+| Entrada | Ordenar la lectura cuando algo aparece | ~500 ms, sube 20 px, una vez, escalonado 50–100 ms |
+| Escena | Contar algo que con texto solo cuesta (un proceso, una herramienta en uso) | Ciclo largo en bucle, con pausa al pasar el mouse o con foco |
+
+Reglas fijas:
+- Solo se anima `transform` y `opacity` (y color en estados). Nada de animar tamaño, `filter: blur` ni sombras en bucle: es lo que castiga el rendimiento en celular.
+- Nada se mueve si no explica algo. Si solo adorna, no va.
+- Toda escena se pausa con hover y con foco de teclado, y con `prefers-reduced-motion` queda quieta, mostrando su primer estado completo.
+- El texto real nunca vive solo dentro de una escena: la escena es `aria-hidden` y el contenido está en el HTML al lado.
+- Cada escena muestra una herramienta real "a nuestra manera": sin logos de marcas, con la paleta, el isologo FA y los avatares "FA" / "Tú".
+
+**Catálogo de escenas.** Son mini interfaces que se arman una vez y se combinan:
+
+| Escena | Representa | Dónde se usa |
+|---|---|---|
+| Chat | La primera conversación (mensaje real del botón de WhatsApp) | Consultora: "Así es trabajar conmigo", etapa 1 |
+| Invitación de calendario | La reunión acordada ("Aceptada") | Consultora: etapa 1 |
+| Documento + panel "Compartir" | La propuesta escrita y quién decide | Consultora: etapa 2 |
+| Frame de diseño con cursores | Diseñar y validar en conjunto (Florencia en magenta, Tú en cian) | Consultora: etapa 3 |
+| Correo de entrega + navegador "Publicado" | La entrega | Consultora: etapa 4 |
+| Planilla / dashboard | Datos que se ordenan | Pendiente (servicio de dashboards) |
+
+En florenciaacuna.com las escenas son solo HTML y CSS (WordPress.com Premium no permite scripts). El recorrido vive en el bloque "Así es trabajar conmigo: recorrido vivo con herramientas" del CSS adicional, con clases `fa-jx-*`: ciclo de 24 s, 6 s por etapa, y cada etapa se desfasa con `animation-delay` negativo.
+
+**Lottie (cambia lo decidido el 2026-11-27):** solo en florenciaux.com, para uno o dos momentos especiales (por ejemplo un sticker que cobra vida o el splash), en formato dotLottie, cargado recién cuando aparece en pantalla y con su versión quieta para `prefers-reduced-motion`. Las piezas se diseñan en Figma. En la consultora no se usa.
 
 **`prefers-reduced-motion`, en dos capas** (antes solo cubría una):
 1. `MotionConfig reducedMotion="user"` en `App.tsx` — cubre toda animación hecha con `motion/react` (reveals, crossfades, el marcador del círculo de "Cómo trabajo").
