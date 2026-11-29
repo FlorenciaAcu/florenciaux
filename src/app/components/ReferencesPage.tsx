@@ -1,9 +1,10 @@
 import { useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { ArrowUpRight, Disc3, X } from "lucide-react";
+import { X } from "lucide-react";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { Sticker } from "./Stickers";
+import { OpenCue } from "./NavArrow";
 import { navigate } from "../lib/router";
 import { useI18n } from "../i18n/useI18n";
 import type { Concept, MoodboardImage } from "../data/referencias";
@@ -398,20 +399,22 @@ function Closing() {
         <h2 className="type-h2 mb-10 text-white lg:mb-14">{CLOSING.title}</h2>
 
         <Reveal>
-          <figure className="-rotate-1 bg-notebook py-[3.3rem] pl-14 pr-8 shadow-[0_2px_6px_rgba(10,10,10,0.08)] lg:max-w-4xl lg:pl-16 lg:pr-16">
-            <blockquote className="type-s1 !font-normal !leading-[1.65rem] text-gray-900">{CLOSING.quote}</blockquote>
-          </figure>
+          <div className="relative lg:max-w-4xl">
+            <figure className="-rotate-1 bg-notebook py-[3.3rem] pl-14 pr-8 shadow-[0_2px_6px_rgba(10,10,10,0.08)] lg:pl-16 lg:pr-16">
+              <blockquote className="type-s1 !font-normal !leading-[1.65rem] text-gray-900">{CLOSING.quote}</blockquote>
+            </figure>
+            <Sticker name="cassette" size={112} rotate={9} className="absolute -bottom-12 right-3 sm:right-8 lg:-right-8 lg:-bottom-14 lg:scale-125" />
+          </div>
         </Reveal>
 
         <a
           href={PLAYLIST.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="group/open type-caption mt-10 inline-flex items-center gap-2 text-gray-300 transition-colors hover:text-cyan focus-visible:text-cyan focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan"
+          className="group/open mt-16 flex items-center justify-between gap-6 border-t border-gray-700 py-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-magenta lg:max-w-4xl"
         >
-          <Disc3 className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
-          <span className="underline underline-offset-4">{PLAYLIST.text}</span>
-          <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
+          <span className="type-h3 text-white transition-colors duration-300 group-hover/open:text-magenta group-focus-visible/open:text-magenta">{PLAYLIST.text}</span>
+          <OpenCue onDark />
           <span className="sr-only">{ui.case.opensInNewTab}</span>
         </a>
       </div>

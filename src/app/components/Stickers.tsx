@@ -116,6 +116,35 @@ const art: Record<string, ReactNode> = {
       <path d="M21 30 Q28 19 43 15" fill="none" stroke="#fff" strokeWidth={3.5} opacity={0.65} />
     </g>
   ),
+  // Cassette tape (original artwork; the band name is plain text, no logo): the mixtape behind "Lo que escucho mientras diseño".
+  cassette: (
+    <g {...line}>
+      <rect x="6" y="20" width="88" height="62" rx="7" fill="#2b2b3a" />
+      <rect x="14" y="27" width="72" height="28" rx="3" fill="#fff" />
+      <path d="M20 34 H80" fill="none" stroke="#ff006e" strokeWidth={2.5} />
+      <text
+        x="50"
+        y="48"
+        textAnchor="middle"
+        fontSize="11"
+        fontWeight="800"
+        fill={INK}
+        stroke="none"
+        textLength="62"
+        lengthAdjust="spacingAndGlyphs"
+        style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+      >
+        LINKIN PARK
+      </text>
+      <rect x="29" y="58" width="42" height="15" rx="7.5" fill="#5a5a78" />
+      <circle cx="40" cy="65.5" r="4" fill="#fff" strokeWidth={2} />
+      <circle cx="60" cy="65.5" r="4" fill="#fff" strokeWidth={2} />
+      <path d="M20 82 L27 74 H73 L80 82" fill="#5a5a78" />
+      <circle cx="12" cy="26" r="1.6" fill="#c8ccd6" stroke="none" />
+      <circle cx="88" cy="26" r="1.6" fill="#c8ccd6" stroke="none" />
+      <path d="M16 17 Q22 12 32 12" fill="none" stroke="#fff" strokeWidth={3.5} opacity={0.6} />
+    </g>
+  ),
   pick: (
     <g {...line}>
       <path d="M50 10 C80 10 93 30 85 55 C78 77 58 93 50 93 C42 93 22 77 15 55 C7 30 20 10 50 10 Z" fill="#00e5ff" />

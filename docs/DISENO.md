@@ -312,3 +312,7 @@ Secuencia: hero → «Todo empieza por entender el proyecto» → «De la idea a
 - **Ecosistema:** cuatro grupos en dos columnas (una línea fina arriba, categoría en rosa, nombres), sin rectángulo central, conectores, descripciones, íconos ni fondo punteado. La frase bajo el título —«Son las que más uso, no las únicas. También pruebo otras, como Google Stitch.»— transmite que no es un conjunto cerrado.
 - Fondos alternados: hero oscuro, relevamiento gris, proceso claro, ecosistema gris, entregables claro, contacto oscuro.
 - **Pendiente en `develop` (inglés):** borrar `AI_ROLES` y todo `AI_EXAMPLES`/«Where I applied it»; `AI_TOOLS` pasa a `{ title, text, groups }` con «These are the tools I use most often, but they're not the only ones. I also explore others, like Google Stitch.» (sin `center`, `note` ni descripciones).
+
+## Cierre de "Cómo diseñé mi portfolio": cassette de Linkin Park
+
+El acceso a la playlist pasa a ser una fila grande debajo de la hoja de cuaderno: sticker de cassette (arte original en `Stickers.tsx`, nombre `cassette`, con "LINKIN PARK" como texto; no se reproduce el logo de la banda ni el de Spotify, que son marcas) + "Lo que escucho mientras diseño" + círculo con flecha que se llena de cian al pasar el mouse. Sigue siendo un enlace real que abre Spotify en otra pestaña. No cambia ningún texto, así que no hay nada nuevo que traducir.
