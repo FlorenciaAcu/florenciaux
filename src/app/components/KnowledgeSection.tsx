@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { ArrowUpRight } from "lucide-react";
 
 interface KnowledgeCard {
   title: string;
@@ -88,9 +89,10 @@ export function KnowledgeSection() {
                   href={card.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="self-start text-sm font-semibold text-[#cc0058] hover:underline underline-offset-4 transition-all mt-auto"
+                  className="self-start inline-flex items-center gap-1 text-sm font-semibold text-[#cc0058] hover:underline underline-offset-4 transition-all mt-auto"
                 >
-                  {card.cta} →
+                  {card.cta}
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               ) : null}
             </motion.div>
