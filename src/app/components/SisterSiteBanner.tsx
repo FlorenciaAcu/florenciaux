@@ -18,7 +18,7 @@ export function SisterSiteBanner() {
     <section aria-label={t.ariaLabel} className="section-screen bg-surface-page/90 py-14">
       <div className="page-container">
         <motion.a
-          href={`${CONSULTING_URL}#servicios`}
+          href={CONSULTING_URL}
           target="_blank"
           rel="noopener noreferrer"
           initial={{ opacity: 0, y: 24 }}
@@ -54,7 +54,8 @@ export function SisterSiteBanner() {
           </div>
 
           {/* Escena: abrir florenciaacuna.com */}
-          <div className="sb-scene relative hidden pb-10 md:block" aria-hidden="true">
+          {/* En mobile también (2026-11-30): la escena va debajo de la invitación */}
+          <div className="sb-scene relative pb-10" aria-hidden="true">
             <div className="relative overflow-hidden rounded-2xl bg-[#111] shadow-[0_30px_60px_-30px_rgba(0,229,255,0.35)] ring-1 ring-white/10 transition-transform duration-500 ease-out group-hover/open:-translate-y-1">
               {/* Barra del navegador con la dirección que se escribe */}
               <div className="relative flex items-center gap-3 border-b border-white/10 bg-white/[0.04] px-4 py-2.5">
@@ -108,7 +109,7 @@ export function SisterSiteBanner() {
             </div>
 
             {/* Mensaje que llega: la conversación empieza */}
-            <div className="sb-chat absolute -bottom-1 -left-6 flex max-w-[16rem] items-start gap-2.5 rounded-2xl rounded-bl-md bg-white px-3.5 py-3 text-[12.5px] leading-snug text-gray-800 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] lg:-left-10">
+            <div className="sb-chat absolute -bottom-1 -left-6 flex max-w-[16rem] items-start gap-2.5 rounded-2xl rounded-bl-md bg-white px-3.5 py-3 text-[12.5px] leading-snug text-gray-800 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.6)] max-md:left-2 lg:-left-10">
               <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#25d366] text-white">
                 <WhatsAppIcon className="h-3.5 w-3.5" />
               </span>

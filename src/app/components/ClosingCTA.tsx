@@ -61,7 +61,8 @@ export function ClosingCTA({ title, text }: { title?: string; text?: string } = 
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="type-title-compact block text-white">{item.label}</span>
-                  <span className="type-caption mt-1 block break-all text-gray-400">{item.detail}</span>
+                  {/* Si el correo no entra en una línea, se corta antes de la @ (nunca en medio de la palabra) */}
+                  <span className="type-caption mt-1 block text-gray-400">{item.detail.replace("@", "​@")}</span>
                 </span>
                 <OpenCue onDark />
                 {item.external && <span className="sr-only">{ui.case.opensInNewTab}</span>}
