@@ -135,7 +135,7 @@ export const experiences: Experience[] = [
     },
     role: "Product Designer",
     company: "Consultoría en productos digitales",
-    location: "San Juan, Argentina",
+    location: "Remoto",
     aboutTitle: "Qué es la consultoría",
     about: "Es mi trabajo independiente diseñando productos digitales y MVPs, en colaboración con clientes y equipos, en distintas etapas del producto.",
     challenge:
@@ -304,13 +304,13 @@ export const experiences: Experience[] = [
     seo: {
       title: "Bridgenext: UX y Product Design",
       description:
-        "UX Designer y Product Designer en Bridgenext, que adquirió Folcode, empresa tecnológica de San Juan: CloudLabs, Respública y un sitio institucional.",
+        "UX Designer y Product Designer en Bridgenext, que adquirió Folcode, empresa tecnológica: CloudLabs, Respública y un sitio institucional.",
     },
     role: "UX Designer / Product Designer",
     company: "Bridgenext",
     aboutTitle: "Qué es Bridgenext",
     challengeTitle: "Mi recorrido",
-    about: "Bridgenext adquirió Folcode, una empresa tecnológica de San Juan, Argentina, especializada en el desarrollo de productos y servicios digitales para distintos clientes. Durante mi etapa allí trabajé en proyectos como CloudLabs, Respública y el rediseño del sitio institucional de Folcode.",
+    about: "Bridgenext adquirió Folcode, una empresa tecnológica especializada en el desarrollo de productos y servicios digitales para distintos clientes. Durante mi etapa allí trabajé en proyectos como CloudLabs, Respública y el rediseño del sitio institucional de Folcode.",
     challenge:
       "Entré a Bridgenext como Pasante Scrum Master, trabajando con backlog, priorización, requerimientos y ceremonias del equipo. Con el tiempo empecé a involucrarme cada vez más en la definición de los productos y encontré en UX/Product Design un rol desde el que podía conectar mejor las necesidades del cliente, las personas usuarias y el equipo de desarrollo.\n\nEse cambio también implicó aprender a moverme entre proyectos con contextos y necesidades diferentes, entendiendo cada problema antes de llevarlo a flujos e interfaces.",
     workText: [
@@ -324,7 +324,7 @@ export const experiences: Experience[] = [
       { src: folcodeServiceDesign, alt: "Service Design: user journey map de Folcode con audiencia, pre-servicio, e investigación de clientes potenciales" },
     ],
     period: "Enero 2020 – Marzo 2022",
-    location: "San Juan, Argentina",
+    location: "Remoto",
     bio: [
       "Comencé como Pasante Scrum Master y evolucioné hacia UX/Product Design, liderando procesos para distintos proyectos: relevamiento con stakeholders, flujos, story maps y prototipos de alta fidelidad.",
     ],

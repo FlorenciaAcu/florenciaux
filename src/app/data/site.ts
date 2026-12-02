@@ -39,12 +39,7 @@ export const structuredData = (lang: Lang = "es") => ({
       description:
         lang === "en"
           ? siteEn.personDescription
-          : "Product Designer especializada en productos digitales, plataformas, MVPs, prototipado funcional e IA aplicada al producto. Basada en San Juan, Argentina.",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "San Juan",
-        addressCountry: "AR",
-      },
+          : "Product Designer especializada en productos digitales, plataformas, MVPs, prototipado funcional e IA aplicada al producto. Trabaja de forma remota con equipos y clientes de distintos países.",
       sameAs: [LINKEDIN_URL, MEDIUM_URL, INSTAGRAM_URL],
       // Formación (2026-11-29): Técnica en Sistemas de Información por la Universidad Nacional de San Juan. Mismo dato en florenciaacuna.com.
       alumniOf: {
