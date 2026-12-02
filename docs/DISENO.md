@@ -239,6 +239,9 @@ Las cuatro tarjetas del home (Cintelink, CEMICO, Buscador Agrícola, Juan Gas GN
 ## Folcode → Bridgenext (2026-11-01)
 Folcode fue adquirida por Bridgenext, y Florencia pidió reemplazar el nombre. La experiencia pasa a `/experiencia/bridgenext` (la dirección anterior redirige con un 308 desde `vercel.json`). Cambian la empresa, "Qué es Bridgenext" (explica que adquirió Folcode), el SEO y el sticker. Se conservan, porque nombran hechos o archivos: el proyecto "Web Folcode" y su enlace de Behance, el texto del rediseño del sitio institucional de Folcode, el texto alternativo de la imagen del journey map y los nombres de archivo `folcode-*.webp`.
 
+## Sin "San Juan" como ubicación de Florencia (2026-12-02)
+Florencia pidió que el sitio no la ate a San Juan: es limitante. Consultoría y Bridgenext muestran "Remoto" bajo el título (Bridgenext fue híbrido por la pandemia). "Qué es Bridgenext" y su SEO ya no dicen "de San Juan". En los datos estructurados (`site.ts`) la descripción dice que trabaja de forma remota y se quitó la dirección. Se conservan, porque nombran hechos de terceros: la Universidad Nacional de San Juan, Canal 13 San Juan y la ubicación de los clientes (Juan Gas en San Juan, CEMICO en Neuquén, Audagno en La Plata).
+
 ## Páginas editoriales: alineación con el sistema (2026-11-01)
 Auditoría de `/como-disene-mi-portfolio` y `/como-trabajo-con-ia` contra `DESIGN_SYSTEM.md` y los componentes existentes:
 - **Ritmo vertical:** secciones de contenido `py-20 lg:py-36` e intro `mb-14 lg:mb-20`, como las secciones del home. El cierre oscuro conserva `py-16 lg:py-24` (excepción del CTA). Los heroes usan el padding de `DetailHero`.

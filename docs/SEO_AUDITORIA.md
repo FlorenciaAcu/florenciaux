@@ -56,7 +56,7 @@ proyecto, sin tocar textos visibles; el título lleva además " | Florencia Acu�
 | InfoCasas | InfoCasas: suscripciones y publicaciones | Diseño de flujos de suscripciones, planes y publicaciones para la web y la app de InfoCasas, plataforma inmobiliaria de Uruguay, como Product Designer para HitOcean. |
 | Cintelink | Cintelink: gestión de combustible | Product Designer en Cintelink, plataforma para gestionar y controlar operaciones de abastecimiento de combustible. |
 | Consultoría | Consultoría en productos digitales | Product Designer independiente: diseño productos digitales y MVPs con clientes y equipos, en distintas etapas del producto. |
-| Bridgenext (antes Folcode) | Bridgenext: UX y Product Design | UX Designer y Product Designer en Bridgenext, que adquirió Folcode, empresa tecnológica de San Juan: CloudLabs, Respública y un sitio institucional. |
+| Bridgenext (antes Folcode) | Bridgenext: UX y Product Design | UX Designer y Product Designer en Bridgenext, que adquirió Folcode, empresa tecnológica: CloudLabs, Respública y un sitio institucional. |
 
 **Datos estructurados.** Revisar con Florencia: `description` y `knowsAbout` mencionan "plataformas SaaS", "Design Systems" y "Rediseño de apps";
 "SaaS" solo aparece en `site.ts` y en un componente sin uso, no en el contenido público. Conviene quitarlo o respaldarlo.
